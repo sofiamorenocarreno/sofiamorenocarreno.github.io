@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sofiamorenocarreno.github.io/sitemap.xml

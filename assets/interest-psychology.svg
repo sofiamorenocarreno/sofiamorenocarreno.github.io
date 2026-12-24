@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff9ef"/><stop offset="1" stop-color="#f8f7fc"/></linearGradient></defs>
+<rect width="800" height="520" rx="40" fill="url(#g)"/>
+<circle cx="250" cy="220" r="110" fill="#ded5ff"/>
+<path d="M250 120c60 0 108 48 108 108s-48 108-108 108" fill="#ded5ff"/>
+<path d="M222 178c18-10 38-14 59-10 24 5 45 22 57 45 8 17 10 36 5 54" fill="none" stroke="#7759db" stroke-width="10" stroke-linecap="round"/>
+<circle cx="248" cy="220" r="10" fill="#22212a"/>
+<rect x="422" y="124" width="284" height="260" rx="30" fill="#fff" stroke="#e5e0ef"/>
+<polyline points="465,317 515,280 560,296 610,230 660,198" fill="none" stroke="#7759db" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="465" cy="317" r="9" fill="#7759db"/>
+<circle cx="515" cy="280" r="9" fill="#7759db"/>
+<circle cx="560" cy="296" r="9" fill="#7759db"/>
+<circle cx="610" cy="230" r="9" fill="#7759db"/>
+<circle cx="660" cy="198" r="9" fill="#7759db"/>
+
+</svg>

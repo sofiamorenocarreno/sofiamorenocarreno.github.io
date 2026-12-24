@@ -1,2 +1,3 @@
-# sofiamorenocarreno.github.io
-Sofia Moreno | Personal Marketing Portfolio
+# Sofia Moreno | Marketing portfolio
+
+Live at https://sofiamorenocarreno.github.io/
