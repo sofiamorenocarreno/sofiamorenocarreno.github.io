@@ -228,7 +228,7 @@ svg.icon{width:30px;height:30px}
 .deck{padding:10px 0 44px}
 .deck-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .deck-grid img{height:auto;aspect-ratio:16/9;border-radius:14px}
-.deck-grid a{display:block}
+.deck-grid a{display:block}.deck-grid figcaption strong{color:var(--ink)}
 #baileys-case .b-treat-hybrid{justify-content:center}
 #baileys-case .b-next{margin-top:44px}
 .notfound{grid-template-columns:1fr}
